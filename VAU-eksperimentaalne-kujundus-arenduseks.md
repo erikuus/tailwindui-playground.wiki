@@ -15,7 +15,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
   <img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/3d415864-ac0c-4ae2-a221-be06b9529e95" width="768px" />
 </kbd>
 
-**NB!**
+**<p>NB!</p>**
 
 - Horisontaalküljendus (valged servad vasakul ja paremal), et sisu ei oleks suurel ekraanil liiga laiali.
 - Põhimenüü (tellimused jne) on nähtaval.
@@ -30,7 +30,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
   <img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/91f81ca6-3764-4aee-aa31-2bf746f1b32e" width="576" />
 </kbd>
 
-**NB!**
+**<p>NB!</p>**
 
 - Horisontaalküljendus on _oluliselt väiksem kui suurel monitor_.
 - Põhimenüü (tellimused jne) on nähtaval.
@@ -46,7 +46,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
    <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/66a7e153-ec3e-4030-bf1d-dd038493929e" width="410" /></kbd>
 </div>
 
-**NB!**
+**<p>NB!</p>**
 
 - Horisontaalküljendus _puudub_.
 - Põhimenüü (tellimused jne) on nähtaval.
@@ -62,7 +62,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
   <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/a0fb7bc7-b0db-4eed-b944-4fc24733b6e5" width="307" /></kbd>
 </div>
 
-**NB!**
+**<p>NB!</p>**
 
 - Horisontaalküljendus puudub.
 - Põhimenüü (tellimused jne) _ei ole nähtaval_.
@@ -81,7 +81,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
   <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/72a5674e-631b-47b4-a3ef-5b58d73135fc" width="156" /></kbd>
 </div>
 
-**NB!**
+**<p>NB!</p>**
 
 - Horisontaalküljendus puudub.
 - Põhimenüü (tellimused jne) ei ole nähtaval.
