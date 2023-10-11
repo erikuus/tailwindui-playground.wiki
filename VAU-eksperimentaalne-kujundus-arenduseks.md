@@ -12,7 +12,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 ## Suur monitor (nt 4K monitor) 
 
 <kbd>
-  <img src="https://github.com/erikuus/vau/assets/1046623/ae403d52-aeb6-4c20-8211-3fd5b6900f84" width="768px" />
+  <img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/3d415864-ac0c-4ae2-a221-be06b9529e95" width="768px" />
 </kbd>
 
 **NB!**
@@ -27,7 +27,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 ## Keskmine ekraan (nt kompaktse sülearvuti ekraan)
 
 <kbd>
-  <img src="https://github.com/erikuus/vau/assets/1046623/faa413a0-fc3f-4f0c-8b30-84c4a633c56f" width="576" />
+  <img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/91f81ca6-3764-4aee-aa31-2bf746f1b32e" width="576" />
 </kbd>
 
 **NB!**
@@ -42,8 +42,8 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 ## Suur tahvelarvuti (nt iPad Pro)
 
 <div style="display: flex">
-   <kbd><img src="https://github.com/erikuus/vau/assets/1046623/99223d11-9ffd-425c-9c51-0d64fd936b5c" width="410" /></kbd>
-   <kbd><img src="https://github.com/erikuus/vau/assets/1046623/7c91d424-9067-40ea-be07-8baf84c93dbb" width="410" /></kbd>
+   <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/ff696e9c-7792-466a-a007-908d86a4856d" width="410" /></kbd>
+   <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/66a7e153-ec3e-4030-bf1d-dd038493929e" width="410" /></kbd>
 </div>
 
 **NB!**
@@ -58,8 +58,8 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 ## Väike tahvelarvuti (nt iPad)
 
 <div style="display: flex">
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/8c44a7d6-f845-42a7-b304-21c18c65e024" width="307" /></kbd>
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/d4b77e94-7c85-412b-b181-419a3034a5e9" width="307" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/3f5a3e2e-10b8-4fac-8fc1-414e4ffa67d8" width="307" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/a0fb7bc7-b0db-4eed-b944-4fc24733b6e5" width="307" /></kbd>
 </div>
 
 **NB!**
@@ -75,10 +75,10 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 ## Telefon
 
 <div style="display: flex">
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/6f09ce20-e82b-4b20-b396-7d87f16c4d59" width="156" /></kbd>
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/4e7e49f8-74b0-4b2d-af6f-011809463924" width="156" /></kbd>
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/0667a931-2d70-4497-afd6-9d56ef85150c" width="156" /></kbd>
-  <kbd><img src="https://github.com/erikuus/vau/assets/1046623/e2d6d331-218d-4e5b-ab15-ab43c6722144" width="156" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/9fd55df3-44e4-491b-ab9c-c9149b2a277e" width="156" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/a56b5a35-59ef-418e-9517-752125351b5a" width="156" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/65e1c9c9-8cdb-47f1-9d97-f87b552767bc" width="156" /></kbd>
+  <kbd><img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/72a5674e-631b-47b4-a3ef-5b58d73135fc" width="156" /></kbd>
 </div>
 
 **NB!**
@@ -95,7 +95,7 @@ Kujundus on optimeeritud viiele erinevale ekraanile:
 
 ## Kokkuvõte
 
-<img src="https://github.com/erikuus/vau/assets/1046623/aa12860e-039b-4f0c-b85f-179f90892bdb" width="100%" />
+<img src="https://github.com/erikuus/tailwindui-playground/assets/1046623/631af7c9-d320-4ad5-89a1-b8da0d354721" width="100%" />
 
 Siin on kõik ekraanisuurused kõrvuti.
 
